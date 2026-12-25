@@ -10,7 +10,7 @@ export default async () => {
   const { matches } = (await r.json()) as { matches: Match[] };
   // Runs every minute, so exactly one run sees 10 minutes to go.
   const m = matches.find(x => x.status === "TIMED" && Math.round((Date.parse(x.utcDate) - Date.now()) / 60e3) === 10);
-  if (m) await push("Hala Madrid! 10 minutes to go", `${m.homeTeam.name} v ${m.awayTeam.name}`);
+  if (m) await push("Hala Madrid 🤍 Real Madrid is playing today!", `${m.homeTeam.name} v ${m.awayTeam.name}`);
 };
 
 export const config = { schedule: "* * * * *" };
