@@ -1,0 +1,6 @@
+node_modules/
+.next/
+.env*
+*.mp3
+*.m4a
+next-env.d.ts
