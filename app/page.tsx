@@ -52,8 +52,6 @@ export default function Home() {
     <main>
       <h1>Hala Madrid!</h1>
       <p role="status">{status}</p>
-      <button id="play" onClick={() => { setParty(true); audio.current ? audio.current.play() : setStatus("Choose your song file first."); }}>Play my song</button>
-      <label>Choose song file<input type="file" accept="audio/*" onChange={e => choose(e.target.files?.[0])} /></label>
       <button onClick={enable}>Enable notifications</button>
       {sub && <textarea readOnly value={sub} />}
       {party && Array.from({ length: 40 }, (_, n) => (
