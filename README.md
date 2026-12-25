@@ -1,4 +1,4 @@
-# Matchday (Next.js + TypeScript on Netlify)
+# Matchday (Real Madrid Match notifier)
 
 1. Push this folder to a GitHub repo.
 2. Run `npx web-push generate-vapid-keys`.
